@@ -1,0 +1,52 @@
+configuration:
+  host:
+    name: Kiszolgáló
+    description: A Samba megosztás, NAS stb. DNS neve vagy IP-címe.
+  share:
+    name: Megosztás
+    description: A megosztás neve.
+  target_dir:
+    name: Célkönyvtár
+    description: A megosztáson belüli könyvtár, ahová a biztonsági mentések kerülnek.
+  username:
+    name: Felhasználónév
+    description: A Samba megosztás eléréséhez szükséges felhasználónév.
+  password:
+    name: Jelszó
+    description: A Samba megosztás eléréséhez szükséges jelszó.
+  keep_local:
+    name: Helyben tartott mentések
+    description: A készüléken megtartandó biztonsági mentések száma.
+  keep_remote:
+    name: Távoli mentések megtartása
+    description: A megosztáson megtartandó biztonsági mentések száma.
+  trigger_time:
+    name: Időzítés ideje
+    description: Az az idő (HH:MM formátumban), amikor a mentés elindul.
+  trigger_days:
+    name: Időzítés napjai
+    description: Azok a napok, amikor a mentés elindul.
+  exclude_addons:
+    name: Kiegészítők kizárása
+    description: A biztonsági mentésből kizárandó kiegészítők listája.
+  exclude_folders:
+    name: Könyvtárak kizárása
+    description: A biztonsági mentésből kizárandó könyvtárak listája.
+  backup_name:
+    name: Mentés neve
+    description: A mentés elnevezése.
+  backup_password:
+    name: Mentés jelszava
+    description: Ha meg van adva, a mentés jelszóval védett lesz.
+  workgroup:
+    name: Munkacsoport
+    description: A Samba megosztáshoz tartozó munkacsoport.
+  compatibility_mode:
+    name: Kompatibilitási mód
+    description: Régi SMB protokollok engedélyezése. NEM ajánlott!
+  skip_precheck:
+    name: Előellenőrzés kihagyása
+    description: Az add-on elindítása anélkül, hogy ellenőrizné a megosztás helyes beállítását.
+  log_level:
+    name: Naplózási szint
+    description: A napló kimenet részletességének beállítása.
